@@ -1,2 +1,40 @@
-# Superstore-Sales-and-Profit-Analysis
-This project analyzes the Superstore dataset to uncover insights into sales, profit, customers, products, and regional performance.The analysis was carried out using Microsoft Excel, with PivotTables, PivotCharts, slicers, and an interactive dashboard used to transform raw sales data into meaningful business insights.
+Superstore Sales & Profit Analysis
+
+An interactive Excel dashboard created to analyze Superstore sales, profit, orders, products, customers, and regional performance. The project focuses on turning raw sales data into meaningful business insights through data cleaning, analysis, and visualization.
+
+🛠️ Tools Used
+
+- Microsoft Excel
+- PivotTables & PivotCharts
+- Slicers & Timeline
+- Data Cleaning
+- Data Visualization
+
+📊 Dataset
+
+- 9,995 rows
+- 20 columns
+- Sales and order data covering customers, products, regions, categories, discounts, sales, and profit.
+
+🎯 Key Areas of Analysis
+
+- Sales and profit performance
+- Product and category performance
+- Regional performance
+- Customer segments
+- Sales trends over time
+- Discount and profitability analysis
+
+📈 Dashboard
+
+"Superstore Dashboard" (dashboard.png)
+
+📄 Project Documentation
+
+For the detailed project overview, methodology, analysis, findings, and recommendations, see:
+
+"View Project Overview" (Superstore_Project_Overview.pdf)
+
+💡 Skills Demonstrated
+
+Excel • Data Analysis • PivotTables • Data Visualization • Dashboard Development • Business Insights
