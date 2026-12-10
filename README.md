@@ -1,4 +1,4 @@
-Superstore Sales & Profit Analysis
+# Superstore Sales & Profit Analysis
 
 An interactive Excel dashboard created to analyze Superstore sales, profit, orders, products, customers, and regional performance. The project focuses on turning raw sales data into meaningful business insights through data cleaning, analysis, and visualization.
 
@@ -19,7 +19,7 @@ An interactive Excel dashboard created to analyze Superstore sales, profit, orde
 - 20 columns
 - Sales and order data covering customers, products, regions, categories, discounts, sales, and profit.
 
-🎯 Key Areas of Analysis
+## 🎯 Key Areas of Analysis
 
 - Sales and profit performance
 - Product and category performance
@@ -28,11 +28,11 @@ An interactive Excel dashboard created to analyze Superstore sales, profit, orde
 - Sales trends over time
 - Discount and profitability analysis
 
-📈 Dashboard
+## 📈 Dashboard
 
 "Superstore Dashboard" (dashboard.png)
 
-📄 Project Documentation
+## 📄 Project Documentation
 
 For the detailed project overview, methodology, analysis, findings, and recommendations, see:
 
