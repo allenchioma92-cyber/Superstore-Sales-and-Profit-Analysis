@@ -11,8 +11,8 @@ An interactive Excel dashboard created to analyze Superstore sales, profit, orde
 - Data Visualization
 
 
-##Data set used
-"C:\Users\USER\Documents\superstore sales analysis project\Sample - Superstore27.pdf"
+#Data set used
+[["C:\Users\USER\Documents\superstore sales analysis project\Sample - Superstore27.pdf"](https://github.com/allenchioma92-cyber/Superstore-Sales-and-Profit-Analysis/blob/main/superstore_sale_analysis.xlsx)](https://github.com/allenchioma92-cyber/Superstore-Sales-and-Profit-Analysis/blob/main/superstore_sale_analysis.xlsx)
 📊 Dataset
 
 - 9,995 rows
