@@ -2,7 +2,7 @@ Superstore Sales & Profit Analysis
 
 An interactive Excel dashboard created to analyze Superstore sales, profit, orders, products, customers, and regional performance. The project focuses on turning raw sales data into meaningful business insights through data cleaning, analysis, and visualization.
 
-🛠️ Tools Used
+## 🛠️ Tools Used
 
 - Microsoft Excel
 - PivotTables & PivotCharts
@@ -11,9 +11,9 @@ An interactive Excel dashboard created to analyze Superstore sales, profit, orde
 - Data Visualization
 
 
-#Data set used
-[["C:\Users\USER\Documents\superstore sales analysis project\Sample - Superstore27.pdf"](https://github.com/allenchioma92-cyber/Superstore-Sales-and-Profit-Analysis/blob/main/superstore_sale_analysis.xlsx)](https://github.com/allenchioma92-cyber/Superstore-Sales-and-Profit-Analysis/blob/main/superstore_sale_analysis.xlsx)
-📊 Dataset
+## Data set used
+- <# href=[["C:\Users\USER\Documents\superstore sales analysis project\Sample - Superstore27.pdf"](https://github.com/allenchioma92-cyber/Superstore-Sales-and-Profit-Analysis/blob/main/superstore_sale_analysis.xlsx)](https://github.com/allenchioma92-cyber/Superstore-Sales-and-Profit-Analysis/blob/main/superstore_sale_analysis.xlsx);Data set</#>
+## 📊 About the Dataset
 
 - 9,995 rows
 - 20 columns
