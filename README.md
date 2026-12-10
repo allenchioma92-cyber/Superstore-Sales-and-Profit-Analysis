@@ -12,7 +12,7 @@ An interactive Excel dashboard created to analyze Superstore sales, profit, orde
 
 
 ## Data set used
-- <# href=[["C:\Users\USER\Documents\superstore sales analysis project\Sample - Superstore27.pdf"](https://github.com/allenchioma92-cyber/Superstore-Sales-and-Profit-Analysis/blob/main/superstore_sale_analysis.xlsx)](https://github.com/allenchioma92-cyber/Superstore-Sales-and-Profit-Analysis/blob/main/superstore_sale_analysis.xlsx);Data set</#>
+- <# href='[["C:\Users\USER\Documents\superstore sales analysis project\Sample - Superstore27.pdf"](https://github.com/allenchioma92-cyber/Superstore-Sales-and-Profit-Analysis/blob/main/superstore_sale_analysis.xlsx)](https://github.com/allenchioma92-cyber/Superstore-Sales-and-Profit-Analysis/blob/main/superstore_sale_analysis.xlsx)'>Data set</#>
 ## 📊 About the Dataset
 
 - 9,995 rows
