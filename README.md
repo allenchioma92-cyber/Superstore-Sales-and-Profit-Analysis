@@ -10,6 +10,9 @@ An interactive Excel dashboard created to analyze Superstore sales, profit, orde
 - Data Cleaning
 - Data Visualization
 
+
+##Data set used
+"C:\Users\USER\Documents\superstore sales analysis project\Sample - Superstore27.pdf"
 📊 Dataset
 
 - 9,995 rows
