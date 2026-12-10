@@ -1,7 +1,20 @@
 # Superstore Sales & Profit Analysis
 
-An interactive Excel dashboard created to analyze Superstore sales, profit, orders, products, customers, and regional performance. The project focuses on turning raw sales data into meaningful business insights through data cleaning, analysis, and visualization.
+<img width="1339" height="461" alt="Superstore sales dashboard" src="https://github.com/user-attachments/assets/8eff3bc2-2640-49b3-8093-fc3862a2cd89" />
 
+ 
+## Project overview
+This project focuses on analyzing a superstore sales data set to uncover meaningful business insights, evaluate sales performance, and understand profitability across different product categories.
+the analysis was carried out using micro soft excel, pivot Tables, and interactive slicers to explore the data and present key findings in a structured dash board.
+
+##  Project objectives
+The major objective of this project were to:
+- Analyze overall sales, profit, and quantity sold.
+- Identify the best performing product categories.
+- Evaluate the relationship between sales and profitability.
+- Identify categories generating high sales but relatively low profits.
+- Present key business insights.
+  
 ## 🛠️ Tools Used
 
 - Microsoft Excel
@@ -10,14 +23,18 @@ An interactive Excel dashboard created to analyze Superstore sales, profit, orde
 - Data Cleaning
 - Data Visualization
 
-
-## Data set used
-- <# href='[["C:\Users\USER\Documents\superstore sales analysis project\Sample - Superstore27.pdf"](https://github.com/allenchioma92-cyber/Superstore-Sales-and-Profit-Analysis/blob/main/superstore_sale_analysis.xlsx)](https://github.com/allenchioma92-cyber/Superstore-Sales-and-Profit-Analysis/blob/main/superstore_sale_analysis.xlsx)'>Data set</#>
-## 📊 About the Dataset
-
-- 9,995 rows
-- 20 columns
-- Sales and order data covering customers, products, regions, categories, discounts, sales, and profit.
+## 📊Data set used
+- [["C:\Users\USER\Documents\superstore sales analysis project\Sample - Superstore27.pdf"](https://github.com/allenchioma92-cyber/Superstore-Sales-and-Profit-Analysis/blob/main/superstore_sale_analysis.xlsx)](https://github.com/allenchioma92-cyber/Superstore-Sales-and-Profit-Analysis/blob/main/superstore_sale_analysis.xlsx)
+  
+## 📊Data set description
+  The data set contains 9,995 records and 20 columns, covering different aspect of the superstore's sales transactions.
+     The data set includes information realating to:
+   - orders and order dates
+   - customers details
+   - product categories and sub categories
+   - sales and profit
+   - quantity sold
+   - shipping and geographical information.
 
 ## 🎯 Key Areas of Analysis
 
@@ -27,8 +44,14 @@ An interactive Excel dashboard created to analyze Superstore sales, profit, orde
 - Customer segments
 - Sales trends over time
 - Discount and profitability analysis
+  ## key findings
+  - The product category with the highest sales also generated the highest profit.
+  - the second highest sales generating category recorded approximately $742,000 in sales but $18,451 in profit, suggesting a potential profitability challenge.
+  - Sales performance and profitability do not always move in thesame direction.
+  - comparing sales and profit across categories provides a better understanding of business performance than looking at revenue alone.
+  
 
-## 📈 Dashboard
+## 📈 Dashboard image
 
 <img width="1339" height="461" alt="Superstore sales dashboard" src="https://github.com/user-attachments/assets/8eff3bc2-2640-49b3-8093-fc3862a2cd89" />
 
